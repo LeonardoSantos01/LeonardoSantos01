@@ -12,25 +12,40 @@ I connect IT infrastructure, networking and troubleshooting experience with soft
 
 ## Technical stack
 
-**Infrastructure & systems**
+**Infrastructure and systems**
 
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-24292F?style=flat-square&logo=linux&logoColor=white) ![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=flat-square) ![DNS](https://img.shields.io/badge/DNS-52677D?style=flat-square) ![DHCP](https://img.shields.io/badge/DHCP-52677D?style=flat-square) ![GPO](https://img.shields.io/badge/GPO-52677D?style=flat-square)
+<table>
+<tr><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=windows&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>Windows Server</strong></td><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>Linux</strong></td><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=windows&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>Active Directory</strong></td></tr>
+<tr><td width="33%" align="left" valign="middle">🌐 &nbsp; <strong>DNS</strong></td><td width="33%" align="left" valign="middle">🔗 &nbsp; <strong>DHCP</strong></td><td width="33%" align="left" valign="middle">⚙️ &nbsp; <strong>GPO</strong></td></tr>
+</table>
 
 **Networking**
 
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-334155?style=flat-square) ![Switching](https://img.shields.io/badge/Switching-334155?style=flat-square) ![Wi-Fi](https://img.shields.io/badge/Wi--Fi-334155?style=flat-square) ![UniFi](https://img.shields.io/badge/UniFi-0559C9?style=flat-square&logo=ubiquiti&logoColor=white)
+<table>
+<tr><td width="33%" align="left" valign="middle">🔗 &nbsp; <strong>TCP/IP</strong></td><td width="33%" align="left" valign="middle">🔀 &nbsp; <strong>Switching</strong></td><td width="33%" align="left" valign="middle">📶 &nbsp; <strong>Wi-Fi</strong></td></tr>
+<tr><td width="33%" align="left" valign="middle"><img src="https://cdn.simpleicons.org/ubiquiti/58A6FF" width="25" height="25" alt=""/> &nbsp; <strong>UniFi</strong></td><td width="33%"></td><td width="33%"></td></tr>
+</table>
 
-**Platforms & tools**
+**Platforms and tools**
 
-![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=flat-square) ![ServiceNow](https://img.shields.io/badge/ServiceNow-177A55?style=flat-square&logo=servicenow&logoColor=white) ![Git](https://img.shields.io/badge/Git-E44C30?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
+<table>
+<tr><td width="33%" align="left" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="25" height="25" alt=""/> &nbsp; <strong>Microsoft 365</strong></td><td width="33%" align="left" valign="middle"><img src="https://cdn.simpleicons.org/servicenow/81B5A1" width="25" height="25" alt=""/> &nbsp; <strong>ServiceNow</strong></td><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>Git</strong></td></tr>
+<tr><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>GitHub</strong></td><td width="33%"></td><td width="33%"></td></tr>
+</table>
 
 **Web development**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+<table>
+<tr><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=html&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>HTML5</strong></td><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>CSS3</strong></td><td width="33%"></td></tr>
+</table>
 
 **Currently learning**
 
-![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-43853D?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) ![Cloud](https://img.shields.io/badge/Cloud-334155?style=flat-square) ![DevSecOps](https://img.shields.io/badge/DevSecOps-334155?style=flat-square)
+<table>
+<tr><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>Java</strong></td><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=spring&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>Spring Boot</strong></td><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>PostgreSQL</strong></td></tr>
+<tr><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>Docker</strong></td><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=terraform&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>Terraform</strong></td><td width="33%" align="left" valign="middle">☁️ &nbsp; <strong>Cloud</strong></td></tr>
+<tr><td width="33%" align="left" valign="middle">🛡️ &nbsp; <strong>DevSecOps</strong></td><td width="33%"></td><td width="33%"></td></tr>
+</table>
 
 ## GitHub activity
 
