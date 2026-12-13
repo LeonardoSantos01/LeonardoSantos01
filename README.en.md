@@ -26,11 +26,17 @@ I connect IT infrastructure, networking and troubleshooting experience with soft
 
 **Web development**
 
-![HTML5, CSS3](assets/stack/web.svg)
+![HTML5, CSS3, JavaScript, Sass / SCSS, Node.js, NPM](assets/stack/web.svg)
 
 **Currently learning**
 
 ![Java, Spring Boot, PostgreSQL, Docker, Terraform, Cloud, DevSecOps](assets/stack/learning.svg)
+
+## Practical experience
+
+**Client project · Service business website** — HTML5, CSS3, Sass/SCSS, JavaScript, Node.js and npm. Modular styling, mobile interactions, technical SEO and on-demand map loading.
+
+[Technical case study](case-studies/web-client.en.md) · Private repository
 
 ## Strategic projects
 

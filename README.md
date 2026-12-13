@@ -26,11 +26,17 @@ Conecto minha experiência em infraestrutura, redes e resolução de problemas a
 
 **Desenvolvimento web**
 
-![HTML5, CSS3](assets/stack/web.svg)
+![HTML5, CSS3, JavaScript, Sass / SCSS, Node.js, NPM](assets/stack/web.svg)
 
 **Em aprofundamento**
 
 ![Java, Spring Boot, PostgreSQL, Docker, Terraform, Cloud, DevSecOps](assets/stack/learning.svg)
+
+## Experiência prática
+
+**Projeto de cliente · Site institucional de serviços** — HTML5, CSS3, Sass/SCSS, JavaScript, Node.js e npm. Estilos modulares, interações mobile, SEO técnico e mapa sob demanda.
+
+[Ver estudo de caso técnico](case-studies/web-client.md) · Repositório privado
 
 ## Projetos estratégicos
 
