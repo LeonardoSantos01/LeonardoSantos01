@@ -1,6 +1,6 @@
 <div align="center">
 
-# Leonardo Santos
+![Leonardo Santos — Infrastructure, Networking & Software Engineering](assets/banner.svg)
 
 **Infrastructure • Networking • Software Engineering**
 
@@ -53,9 +53,30 @@ Este perfil reúne aplicações, estudos e experimentos técnicos. Projetos priv
 
 ## Portfólio público
 
-- [Projeto Link](https://github.com/LeonardoSantos01/projetolink.github.io) — experimento de desenvolvimento web.
-- [Website](https://github.com/LeonardoSantos01/website.github.io) — estudos de interfaces web.
-- [Página de captura](https://github.com/LeonardoSantos01/pag-cap.github.io) — projeto web de aprendizado.
+| Projeto | Descrição |
+| :--- | :--- |
+| [![Projeto Link](https://img.shields.io/badge/Projeto%20Link-24292F?style=for-the-badge&logo=github)](https://github.com/LeonardoSantos01/projetolink.github.io) | Experimento de desenvolvimento web |
+| [![Website](https://img.shields.io/badge/Website-24292F?style=for-the-badge&logo=github)](https://github.com/LeonardoSantos01/website.github.io) | Estudos de interfaces web |
+| [![Página de captura](https://img.shields.io/badge/P%C3%A1gina%20de%20captura-24292F?style=for-the-badge&logo=github)](https://github.com/LeonardoSantos01/pag-cap.github.io) | Projeto web de aprendizado |
+| [![Fullstack](https://img.shields.io/badge/Estudos%20Fullstack-24292F?style=for-the-badge&logo=github)](https://github.com/LeonardoSantos01/curso-dev-fullstack) | Repositório de estudos |
+
+[Modelo de documentação para novos projetos](templates/README-template.md)
+
+## Atividade no GitHub
+
+<div align="center">
+
+[![Estatísticas GitHub](https://github-readme-stats.vercel.app/api?username=LeonardoSantos01&show_icons=true&theme=github_dark&hide_border=true)](https://github.com/LeonardoSantos01)
+
+[![Linguagens dos repositórios públicos](https://github-readme-stats.vercel.app/api/top-langs/?username=LeonardoSantos01&layout=compact&theme=github_dark&hide_border=true)](https://github.com/LeonardoSantos01?tab=repositories)
+
+[![Sequência de contribuições](https://streak-stats.demolab.com?user=LeonardoSantos01&theme=github-dark-blue&hide_border=true)](https://github.com/LeonardoSantos01)
+
+</div>
+
+### Contribution Snake
+
+[Animação das contribuições — disponível após a primeira execução](https://github.com/LeonardoSantos01/LeonardoSantos01/actions/workflows/snake.yml)
 
 ## Minha jornada
 
