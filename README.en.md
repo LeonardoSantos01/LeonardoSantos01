@@ -12,40 +12,25 @@ I connect IT infrastructure, networking and troubleshooting experience with soft
 
 ## Technical stack
 
-**Infrastructure and systems**
+**Infrastructure & systems**
 
-<table>
-<tr><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=windows&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>Windows Server</strong></td><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>Linux</strong></td><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=windows&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>Active Directory</strong></td></tr>
-<tr><td width="33%" align="left" valign="middle">🌐 &nbsp; <strong>DNS</strong></td><td width="33%" align="left" valign="middle">🔗 &nbsp; <strong>DHCP</strong></td><td width="33%" align="left" valign="middle">⚙️ &nbsp; <strong>GPO</strong></td></tr>
-</table>
+![Windows Server, Linux, Active Directory, DNS, DHCP, GPO](assets/stack/infra.svg)
 
 **Networking**
 
-<table>
-<tr><td width="33%" align="left" valign="middle">🔗 &nbsp; <strong>TCP/IP</strong></td><td width="33%" align="left" valign="middle">🔀 &nbsp; <strong>Switching</strong></td><td width="33%" align="left" valign="middle">📶 &nbsp; <strong>Wi-Fi</strong></td></tr>
-<tr><td width="33%" align="left" valign="middle"><img src="https://cdn.simpleicons.org/ubiquiti/58A6FF" width="25" height="25" alt=""/> &nbsp; <strong>UniFi</strong></td><td width="33%"></td><td width="33%"></td></tr>
-</table>
+![TCP/IP, Switching, Wi-Fi, UniFi](assets/stack/network.svg)
 
-**Platforms and tools**
+**Platforms & tools**
 
-<table>
-<tr><td width="33%" align="left" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="25" height="25" alt=""/> &nbsp; <strong>Microsoft 365</strong></td><td width="33%" align="left" valign="middle"><img src="https://cdn.simpleicons.org/servicenow/81B5A1" width="25" height="25" alt=""/> &nbsp; <strong>ServiceNow</strong></td><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>Git</strong></td></tr>
-<tr><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>GitHub</strong></td><td width="33%"></td><td width="33%"></td></tr>
-</table>
+![Microsoft 365, ServiceNow, Git, GitHub](assets/stack/platform.svg)
 
 **Web development**
 
-<table>
-<tr><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=html&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>HTML5</strong></td><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>CSS3</strong></td><td width="33%"></td></tr>
-</table>
+![HTML5, CSS3](assets/stack/web.svg)
 
 **Currently learning**
 
-<table>
-<tr><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>Java</strong></td><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=spring&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>Spring Boot</strong></td><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>PostgreSQL</strong></td></tr>
-<tr><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>Docker</strong></td><td width="33%" align="left" valign="middle"><img src="https://skillicons.dev/icons?i=terraform&amp;theme=dark" width="25" height="25" alt=""/> &nbsp; <strong>Terraform</strong></td><td width="33%" align="left" valign="middle">☁️ &nbsp; <strong>Cloud</strong></td></tr>
-<tr><td width="33%" align="left" valign="middle">🛡️ &nbsp; <strong>DevSecOps</strong></td><td width="33%"></td><td width="33%"></td></tr>
-</table>
+![Java, Spring Boot, PostgreSQL, Docker, Terraform, Cloud, DevSecOps](assets/stack/learning.svg)
 
 ## GitHub activity
 
