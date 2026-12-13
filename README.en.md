@@ -34,12 +34,9 @@ I connect IT infrastructure, networking and troubleshooting experience with soft
 
 ## GitHub activity
 
-<div align="center">
-  <a href="https://github.com/LeonardoSantos01"><img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=LeonardoSantos01&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;locale=en"/></a>
-  <a href="https://github.com/LeonardoSantos01?tab=repositories"><img width="45%" alt="Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeonardoSantos01&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;locale=en"/></a>
+[![GitHub activity dashboard](assets/activity/en.svg)](https://github.com/LeonardoSantos01)
 
-  <a href="https://github.com/LeonardoSantos01"><img width="64%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=LeonardoSantos01&amp;theme=github-dark-blue&amp;hide_border=true&amp;locale=en"/></a>
-</div>
+[Refresh status](https://github.com/LeonardoSantos01/LeonardoSantos01/actions/workflows/activity.yml)
 
 ## Featured projects
 

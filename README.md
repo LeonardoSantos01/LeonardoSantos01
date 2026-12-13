@@ -34,12 +34,9 @@ Conecto minha experiência em infraestrutura, redes e resolução de problemas a
 
 ## Atividade no GitHub
 
-<div align="center">
-  <a href="https://github.com/LeonardoSantos01"><img width="49%" alt="Estatísticas GitHub" src="https://github-readme-stats.vercel.app/api?username=LeonardoSantos01&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;locale=pt-br"/></a>
-  <a href="https://github.com/LeonardoSantos01?tab=repositories"><img width="45%" alt="Linguagens" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeonardoSantos01&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;locale=pt-br"/></a>
+[![Painel de atividade do GitHub](assets/activity/pt.svg)](https://github.com/LeonardoSantos01)
 
-  <a href="https://github.com/LeonardoSantos01"><img width="64%" alt="Sequência de contribuições" src="https://streak-stats.demolab.com?user=LeonardoSantos01&amp;theme=github-dark-blue&amp;hide_border=true&amp;locale=pt-br"/></a>
-</div>
+[Status da atualização](https://github.com/LeonardoSantos01/LeonardoSantos01/actions/workflows/activity.yml)
 
 ## Projetos em destaque
 
