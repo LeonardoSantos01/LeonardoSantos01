@@ -26,7 +26,7 @@ I connect IT infrastructure, networking and troubleshooting experience with soft
 
 **Web development**
 
-![HTML5, CSS3, JavaScript, Sass / SCSS, Node.js, NPM](assets/stack/web.svg)
+![HTML5, CSS3, JavaScript, Sass / SCSS, Node.js, NPM](assets/stack/web-v2.svg)
 
 **Currently learning**
 

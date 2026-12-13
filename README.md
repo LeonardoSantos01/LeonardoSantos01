@@ -26,7 +26,7 @@ Conecto minha experiência em infraestrutura, redes e resolução de problemas a
 
 **Desenvolvimento web**
 
-![HTML5, CSS3, JavaScript, Sass / SCSS, Node.js, NPM](assets/stack/web.svg)
+![HTML5, CSS3, JavaScript, Sass / SCSS, Node.js, NPM](assets/stack/web-v2.svg)
 
 **Em aprofundamento**
 
