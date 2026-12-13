@@ -32,22 +32,13 @@ Conecto minha experiência em infraestrutura, redes e resolução de problemas a
 
 ![Java, Spring Boot, PostgreSQL, Docker, Terraform, Cloud, DevSecOps](assets/stack/learning.svg)
 
+## Projetos estratégicos
+
+![Finance AI: planejado; HomeLab: laboratório; Windows Custom: projeto pessoal](assets/projects/pt.svg)
+
 ## Atividade no GitHub
 
-[![Painel de atividade do GitHub](assets/activity/pt.svg)](https://github.com/LeonardoSantos01)
-
-[Status da atualização](https://github.com/LeonardoSantos01/LeonardoSantos01/actions/workflows/activity.yml)
-
-## Projetos em destaque
-
-<table>
-<tr><td width="50%"><a href="https://github.com/LeonardoSantos01/projetolink.github.io"><strong>Projeto Link</strong></a><p>Experimento web</p><img alt="HTML" src="https://img.shields.io/badge/Web-24292F?style=flat-square&amp;logo=github"/></td><td width="50%"><a href="https://github.com/LeonardoSantos01/website.github.io"><strong>Website</strong></a><p>Interfaces web</p><img alt="HTML" src="https://img.shields.io/badge/Web-24292F?style=flat-square&amp;logo=github"/></td></tr>
-<tr><td width="50%"><a href="https://github.com/LeonardoSantos01/pag-cap.github.io"><strong>Página de captura</strong></a><p>Projeto de aprendizado</p><img alt="HTML" src="https://img.shields.io/badge/Web-24292F?style=flat-square&amp;logo=github"/></td><td width="50%"><a href="https://github.com/LeonardoSantos01/curso-dev-fullstack"><strong>Estudos Fullstack</strong></a><p>Estudos de desenvolvimento</p><img alt="HTML" src="https://img.shields.io/badge/Web-24292F?style=flat-square&amp;logo=github"/></td></tr>
-</table>
-
-**Roadmap pessoal:** Finance AI (planejado) · HomeLab (laboratórios) · Windows Custom (projeto de automação).
-
-[Modelo de documentação de projetos](templates/README-template.md) · [Contribution Snake](https://github.com/LeonardoSantos01/LeonardoSantos01/actions/workflows/snake.yml)
+![Painel de atividade pública](assets/activity/pt.svg)
 
 <div align="center">
 

@@ -19,7 +19,7 @@ QUERY = """query($login:String!, $from:DateTime!, $to:DateTime!, $cursor:String)
  }
  repositories(first:100, after:$cursor, ownerAffiliations:OWNER, privacy:PUBLIC, isFork:false) {
  pageInfo { hasNextPage endCursor }
- nodes { stargazerCount languages(first:100,orderBy:{field:SIZE,direction:DESC}) { edges { size node { name } } } }
+ nodes { name stargazerCount languages(first:100,orderBy:{field:SIZE,direction:DESC}) { edges { size node { name } } } }
  }
  }
 }"""
@@ -46,6 +46,8 @@ def collect():
         repos=user["repositories"]
         for repo in repos["nodes"]:
             stars+=repo["stargazerCount"]
+            if repo["name"].lower()==LOGIN.lower():
+                continue
             for edge in repo["languages"]["edges"]:
                 langs[edge["node"]["name"]]+=edge["size"]
         if not repos["pageInfo"]["hasNextPage"]:
@@ -75,20 +77,18 @@ def render(data,en):
         s.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}"'+(f' stroke="{stroke}"' if stroke else '')+'/>')
     def text(x,y,value,size=14,color="#e6edf3",weight=400,anchor="start"):
         s.append(f'<text x="{x}" y="{y}" font-family="Arial,Helvetica,sans-serif" font-size="{size}" font-weight="{weight}" fill="{color}" text-anchor="{anchor}">{esc(value)}</text>')
-    labels=["Contributions","Commits","Pull requests","Stars","Current streak","Longest streak"] if en else ["Contribuições","Commits","Pull requests","Estrelas","Sequência atual","Maior sequência"]
-    titles=["Public activity · last 365 days","Language distribution","Contribution calendar"] if en else ["Atividade pública · últimos 365 dias","Distribuição de linguagens","Calendário de contribuições"]
-    if data["snapshot"]:
-        titles[0]="Previous snapshot · awaiting sync" if en else "Captura anterior · aguardando sincronização"
-    rect(0,0,680,330 if data["snapshot"] else 425,"#0d1117",12)
+    labels=["Contributions","Commits","Current streak"] if en else ["Contribuições","Commits","Sequência atual"]
+    titles=["Public activity · last 365 days","Project languages"] if en else ["Atividade pública · últimos 365 dias","Linguagens dos projetos"]
+    rect(0,0,680,254,"#0d1117",12)
     text(16,25,titles[0],16,"#79c0ff",700)
-    for i,(label,value) in enumerate(zip(labels,data["values"])):
+    for i,(label,value) in enumerate(zip(labels,[data["values"][0],data["values"][1],data["values"][4]])):
         x=16+(i%3)*219
         y=40+(i//3)*73
         rect(x,y,210,65,"#161b22",8,"#30363d")
         text(x+13,y+23,label,12,"#8b949e",600)
         text(x+13,y+51,value,25,"#e6edf3",700)
-    text(16,206,titles[1],15,"#79c0ff",700)
-    rect(16,217,648,89,"#161b22",8,"#30363d")
+    text(16,133,titles[1],15,"#79c0ff",700)
+    rect(16,144,648,89,"#161b22",8,"#30363d")
     pairs=sorted(data["languages"].items(),key=lambda p:-p[1])
     total=sum(v for _,v in pairs)
     if len(pairs)>5:
@@ -98,29 +98,19 @@ def render(data,en):
         for i,(name,size) in enumerate(pairs):
             color=COLORS.get(name,["#58a6ff","#d29922","#3fb950","#a371f7","#8b949e"][i%5])
             w=620*size/total
-            rect(round(x,2),232,round(w,2),10,color,2)
+            rect(round(x,2),159,round(w,2),10,color,2)
             x+=w
             lx=30+(i%3)*205
-            ly=264+(i//3)*21
+            ly=191+(i//3)*21
             rect(lx,ly-10,9,9,color,2)
             text(lx+15,ly,f"{name} {100*size/total:.1f}%",12)
     else:
-        text(30,256,"No language data" if en else "Sem dados de linguagens",12,"#8b949e")
-    if not data["snapshot"]:
-        text(16,331,titles[2],15,"#79c0ff",700)
-        weeks=data["weeks"]
-        maxday=max((d["contributionCount"] for w in weeks for d in w["contributionDays"]),default=0)
-        shades=["#21262d","#0e4429","#006d32","#26a641","#39d353"]
-        for wi,week in enumerate(weeks):
-            for day in week["contributionDays"]:
-                date=dt.date.fromisoformat(day["date"])
-                n=day["contributionCount"]
-                level=0 if n==0 else min(4,1+int(3*(n-1)/max(1,maxday-1)))
-                rect(16+wi*12,343+((date.weekday()+1)%7)*9,9,7,shades[level],2)
-        text(16,419,("Updated " if en else "Atualizado em ")+data["date"]+(" · stars/languages: public non-fork repositories" if en else " · estrelas/linguagens: repositórios públicos sem forks"),10,"#8b949e")
-    else:
-        text(16,321,("Screenshot values · 2026-12-13 · periods differ" if en else "Valores da captura · 13/12/2026 · métricas com períodos distintos"),10,"#8b949e")
-    h=330 if data["snapshot"] else 425
+        text(30,183,("Awaiting filtered data" if en else "Aguardando dados filtrados") if data.get("snapshot") else ("No language data" if en else "Sem dados de linguagens"),12,"#8b949e")
+    note=("Updated " if en else "Atualizado em ")+data["date"]+(" · public non-fork projects; profile repo excluded" if en else " · projetos públicos sem forks; perfil excluído")
+    if data.get("snapshot"):
+        note="Last confirmed activity · language split awaiting refresh" if en else "Última atividade confirmada · linguagens aguardando atualização"
+    text(16,245,note,10,"#8b949e")
+    h=254
     title=esc(titles[0])
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="680" height="{h}" viewBox="0 0 680 {h}" role="img"><title>{title}</title>'+''.join(s)+'</svg>'
 
@@ -128,7 +118,7 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("--snapshot",action="store_true")
     args=parser.parse_args()
-    data={"values":[17,9,0,0,1,2],"languages":{"HTML":5407,"CSS":4593},"snapshot":True} if args.snapshot else collect()
+    data={"values":[18,17,0,0,1,1],"languages":{},"date":"2026-12-13","snapshot":True} if args.snapshot else collect()
     OUT.mkdir(parents=True,exist_ok=True)
     for name,en in [("pt",False),("en",True)]:
         (OUT/(name+".svg")).write_text(render(data,en),encoding="utf-8")
