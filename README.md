@@ -4,9 +4,11 @@
 
 **Português 🇧🇷** · [English 🇺🇸](README.en.md)
 
-Analista de Infraestrutura · Tecnólogo em Análise e Desenvolvimento de Sistemas
+Analista de Service Desk · Infraestrutura e Operações de TI
 
 Conecto minha experiência em infraestrutura, redes e resolução de problemas ao desenvolvimento de software, automação e segurança.
+
+[Portfólio](https://leonardo-santos-portfolio-pearl.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/leonardolssantos/)
 
 </div>
 

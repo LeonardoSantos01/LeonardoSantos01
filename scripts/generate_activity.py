@@ -75,20 +75,20 @@ def render(data,en):
     s=[]
     def rect(x,y,w,h,fill,rx=0,stroke=None):
         s.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}"'+(f' stroke="{stroke}"' if stroke else '')+'/>')
-    def text(x,y,value,size=14,color="#e6edf3",weight=400,anchor="start"):
-        s.append(f'<text x="{x}" y="{y}" font-family="Arial,Helvetica,sans-serif" font-size="{size}" font-weight="{weight}" fill="{color}" text-anchor="{anchor}">{esc(value)}</text>')
+    def text(x,y,value,size=14,color="#eeeae4",weight=400,anchor="start"):
+        s.append(f'<text x="{x}" y="{y}" font-family="DM Sans,Arial,Helvetica,sans-serif" font-size="{size}" font-weight="{weight}" fill="{color}" text-anchor="{anchor}">{esc(value)}</text>')
     labels=["Contributions","Commits","Current streak"] if en else ["Contribuições","Commits","Sequência atual"]
     titles=["Public activity · last 365 days","Project languages"] if en else ["Atividade pública · últimos 365 dias","Linguagens dos projetos"]
-    rect(0,0,680,254,"#0d1117",12)
-    text(16,25,titles[0],16,"#79c0ff",700)
+    rect(0,0,680,254,"#111314",4)
+    text(16,25,titles[0],16,"#b4c9d8",700)
     for i,(label,value) in enumerate(zip(labels,[data["values"][0],data["values"][1],data["values"][4]])):
         x=16+(i%3)*219
         y=40+(i//3)*73
-        rect(x,y,210,65,"#161b22",8,"#30363d")
-        text(x+13,y+23,label,12,"#8b949e",600)
-        text(x+13,y+51,value,25,"#e6edf3",700)
-    text(16,133,titles[1],15,"#79c0ff",700)
-    rect(16,144,648,89,"#161b22",8,"#30363d")
+        rect(x,y,210,65,"#1a1d1e",4,"#343a3b")
+        text(x+13,y+23,label,12,"#a9aead",600)
+        text(x+13,y+51,value,25,"#eeeae4",700)
+    text(16,133,titles[1],15,"#b4c9d8",700)
+    rect(16,144,648,89,"#1a1d1e",4,"#343a3b")
     pairs=sorted(data["languages"].items(),key=lambda p:-p[1])
     total=sum(v for _,v in pairs)
     if len(pairs)>5:
@@ -96,7 +96,7 @@ def render(data,en):
     x=30
     if total:
         for i,(name,size) in enumerate(pairs):
-            color=COLORS.get(name,["#58a6ff","#d29922","#3fb950","#a371f7","#8b949e"][i%5])
+            color=COLORS.get(name,["#58a6ff","#d29922","#3fb950","#a371f7","#a9aead"][i%5])
             w=620*size/total
             rect(round(x,2),159,round(w,2),10,color,2)
             x+=w
@@ -105,11 +105,11 @@ def render(data,en):
             rect(lx,ly-10,9,9,color,2)
             text(lx+15,ly,f"{name} {100*size/total:.1f}%",12)
     else:
-        text(30,183,("Awaiting filtered data" if en else "Aguardando dados filtrados") if data.get("snapshot") else ("No language data" if en else "Sem dados de linguagens"),12,"#8b949e")
+        text(30,183,("Awaiting filtered data" if en else "Aguardando dados filtrados") if data.get("snapshot") else ("No language data" if en else "Sem dados de linguagens"),12,"#a9aead")
     note=("Updated " if en else "Atualizado em ")+data["date"]+(" · public non-fork projects; profile repo excluded" if en else " · projetos públicos sem forks; perfil excluído")
     if data.get("snapshot"):
         note="Last confirmed activity · language split awaiting refresh" if en else "Última atividade confirmada · linguagens aguardando atualização"
-    text(16,245,note,10,"#8b949e")
+    text(16,245,note,10,"#a9aead")
     h=254
     title=esc(titles[0])
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="680" height="{h}" viewBox="0 0 680 {h}" role="img"><title>{title}</title>'+''.join(s)+'</svg>'

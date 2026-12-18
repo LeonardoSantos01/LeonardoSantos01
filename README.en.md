@@ -4,9 +4,11 @@
 
 [Português 🇧🇷](README.md) · **English 🇺🇸**
 
-Infrastructure Analyst · Systems Analysis and Development graduate
+Service Desk Analyst · IT Infrastructure and Operations
 
 I connect IT infrastructure, networking and troubleshooting experience with software development, automation and security.
+
+[Portfolio](https://leonardo-santos-portfolio-pearl.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/leonardolssantos/)
 
 </div>
 
