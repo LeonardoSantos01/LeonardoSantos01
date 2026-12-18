@@ -1,6 +1,6 @@
 <div align="center">
 
-![Leonardo Santos](assets/banner.svg)
+![Leonardo Santos](assets/banner-minimalista.png)
 
 **Português 🇧🇷** · [English 🇺🇸](README.en.md)
 
